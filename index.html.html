@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio of Dhayanidhi M, Information Technology student.">
+  <title>Dhayanidhi M | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#0b1120;--panel:#151f32;--panel2:#111b2e;--blue:#38bdf8;--text:#f1f5f9;--muted:#a5b4c8;--line:#26344b}
+    *{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+    body{font-family:Poppins,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.7}
+    a{color:inherit}
+    header{position:sticky;top:0;z-index:10;background:rgba(17,27,46,.96);backdrop-filter:blur(10px);padding:16px 8%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line)}
+    .logo{font-size:25px;font-weight:800;color:var(--blue);text-decoration:none}
+    nav{display:flex;gap:20px;flex-wrap:wrap}nav a{text-decoration:none;font-size:13px;color:var(--text);transition:.2s}nav a:hover{color:var(--blue)}
+    section{padding:82px 8%;scroll-margin-top:75px}.hero{min-height:82vh;display:flex;align-items:center;justify-content:space-between;gap:40px}
+    .hero-copy{max-width:680px}.eyebrow{color:var(--blue);font-weight:600}.hero h1{font-size:clamp(38px,6vw,64px);line-height:1.15;margin:12px 0}.hero h1 span,.section-title span{color:var(--blue)}
+    .hero p,.about p,.card p,.card li,.contact p{color:var(--muted)}.hero p{margin:20px 0 28px;max-width:620px}
+    .avatar{width:250px;height:250px;flex:0 0 250px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#38bdf8,#2563eb);border:7px solid #263b58;box-shadow:0 0 35px #38bdf855;font-size:72px;font-weight:800}
+    .btn{display:inline-block;padding:11px 23px;border-radius:7px;background:var(--blue);color:#08111f;text-decoration:none;font-weight:700;transition:.2s}.btn:hover{transform:translateY(-3px);background:#fff}
+    .section-title{text-align:center;font-size:34px;margin-bottom:36px}.about,.card,.contact{background:var(--panel);border:1px solid var(--line);border-radius:14px}.about{max-width:950px;margin:auto;padding:30px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}.card{padding:24px;transition:.2s}.card:hover{transform:translateY(-5px);border-color:var(--blue)}.card h3{color:var(--blue);margin-bottom:10px}.card ul{padding-left:20px}.tag{display:inline-block;background:#203a54;color:#7dd3fc;padding:6px 12px;border-radius:20px;margin:4px;font-size:13px}
+    .timeline{max-width:850px;margin:auto;display:grid;gap:18px}.date{font-size:13px;color:var(--blue);font-weight:600}.contact{max-width:680px;margin:auto;padding:32px;text-align:center}.contact p{margin:12px 0;overflow-wrap:anywhere}.contact a:not(.btn){color:var(--blue);text-decoration:none}
+    footer{text-align:center;padding:22px;background:var(--panel2);color:var(--muted);font-size:13px}
+    @media(max-width:800px){header{flex-direction:column;gap:10px}nav{justify-content:center;gap:12px}.hero{flex-direction:column-reverse;text-align:center;justify-content:center}.avatar{width:185px;height:185px;flex-basis:185px;font-size:55px}section{padding:65px 6%}}
+  </style>
+</head>
+<body>
+  <header>
+    <a class="logo" href="#home">DHAYA.</a>
+    <nav aria-label="Main navigation">
+      <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">HELLO, I'M</p>
+        <h1>DHAYANIDHI <span>M</span></h1>
+        <h2 class="eyebrow">B.Sc. Information Technology Student</h2>
+        <p>An enthusiastic Information Technology student interested in programming, technology and continuous learning. I aim to build my career in the IT industry by applying my technical knowledge and teamwork skills.</p>
+        <a class="btn" href="#contact">Contact Me</a>
+      </div>
+      <div class="avatar" aria-label="Initials DM">DM</div>
+    </section>
+
+    <section id="about">
+      <h2 class="section-title">About <span>Me</span></h2>
+      <div class="about"><p>I am Dhayanidhi M, pursuing B.Sc. Information Technology at Dr. G.R. Damodaran College of Science. I have knowledge of Python, C, C++, Data Structures and Java Algorithm. I enjoy learning new technologies and developing my technical and professional skills. I value teamwork, leadership, coordination and responsibility.</p></div>
+    </section>
+
+    <section id="skills">
+      <h2 class="section-title">My <span>Skills</span></h2>
+      <div class="grid">
+        <article class="card"><h3>Technical Skills</h3><span class="tag">Python</span><span class="tag">C</span><span class="tag">C++</span><span class="tag">Data Structures</span><span class="tag">Java Algorithm</span></article>
+        <article class="card"><h3>Soft Skills</h3><ul><li>Team Management</li><li>Leadership</li><li>Team Coordination</li><li>Responsibility</li></ul></article>
+        <article class="card"><h3>Languages</h3><ul><li>Tamil</li><li>English</li></ul></article>
+      </div>
+    </section>
+
+    <section id="education">
+      <h2 class="section-title">My <span>Education</span></h2>
+      <div class="timeline">
+        <article class="card"><span class="date">2024 – 2027</span><h3>B.Sc. Information Technology</h3><p>Dr. G.R. Damodaran College of Science</p><p>Bharathiar University · Currently pursuing</p></article>
+        <article class="card"><h3>Higher Secondary Certificate (HSC)</h3><p>Vidhyaa Vikas Matric Higher Secondary School</p></article>
+        <article class="card"><h3>Secondary School Leaving Certificate (SSLC)</h3><p>Vidhyaa Vikas Matric Higher Secondary School</p></article>
+      </div>
+    </section>
+
+    <section id="certifications">
+      <h2 class="section-title">Certifications &amp; <span>Activities</span></h2>
+      <div class="grid">
+        <article class="card"><h3>MongoDB</h3><p>MongoDB certification.</p></article>
+        <article class="card"><h3>DDCN – ISOC</h3><p>Designing and Developing Network (DDCN–ISOC).</p></article>
+        <article class="card"><h3>Internship / Training</h3><p>Designing and Developing Network (DDCN–ISOC).</p></article>
+        <article class="card"><h3>Academic Activities</h3><p>Organized events through the GRD Developer Club – GRD Student Chapter.</p></article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2 class="section-title">Contact <span>Me</span></h2>
+      <div class="contact">
+        <h3>Let's Connect!</h3>
+        <p>I'm interested in learning, growing and exploring opportunities in the IT industry.</p>
+        <p>Phone: <a href="tel:6369678789">6369678789</a></p>
+        <p>Email: <a href="mailto:dhayanidhi0708@gmail.com">dhayanidhi0708@gmail.com</a></p>
+        <p>Location: Tirupur, Tamil Nadu</p>
+        <a class="btn" href="mailto:dhayanidhi0708@gmail.com">Send Me an Email</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>© 2026 Dhayanidhi M · Personal Portfolio</footer>
+</body>
+</html>
